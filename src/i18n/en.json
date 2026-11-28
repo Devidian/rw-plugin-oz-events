@@ -1,0 +1,109 @@
+{
+  "tc": {
+    "cmd": {
+      "help": "Help:\nAvailable chat commands:\n<color=red>/PH_PLUGIN_CMD status</color> shows plugin infos\n<color=red>/PH_PLUGIN_CMD open</color> opens the plugin menu\n<color=red>/PH_PLUGIN_CMD help</color> shows this help\n\n<color=yellow>Tip:</color> Bind the command <color=red>/PH_PLUGIN_CMD open</color> to a mouse button or keyboard key.",
+      "status": "🔎 Plugin Status\n➡️ Plugin version: PH_VERSION\n➡️ Installed languages: PH_LANG_AVAILABLE\n➡️ Your language: PH_LANGUAGE\n➡️ Used language: PH_USEDLANG\n➡️ Translated by: Devidian"
+    },
+    "data": {
+      "desc": "Here you can view stored player data for PH_PLUGIN_NAME.",
+      "empty": "No stored player data is available for this plugin yet.",
+      "title": "Saved Data for PH_PLUGIN_NAME"
+    },
+    "err": {
+      "cmd": {
+        "unknown": "Unknown command. Type <color=red>/PH_PLUGIN_CMD help</color> for help."
+      }
+    },
+    "msg": {
+      "plugin": {
+        "welcome": "ℹ️ <color=#F00000>PH_PLUGIN_NAME</color> | <color=#F0F000>vPH_PLUGIN_VERSION</color> | <color=#C0C0C0>/PH_PLUGIN_CMD</color> | loaded!"
+      }
+    },
+    "settings": {
+      "desc": "Here you can adjust the player-facing settings for PH_PLUGIN_NAME.",
+      "empty": "No player settings are available for PH_PLUGIN_NAME yet.",
+      "title": "Plugin Settings for PH_PLUGIN_NAME"
+    },
+    "setting": {
+      "enablewelcomemessage": {
+        "desc": "If true, this plugin sends a welcome message when a player joins.",
+        "label": "Welcome message"
+      },
+      "examplesecret": {
+        "desc": "Template example for a sensitive value. Replace or remove in real plugins.",
+        "label": "Example secret"
+      },
+      "examples": {
+        "desc": "Replace or remove template-only examples.",
+        "label": "Examples"
+      },
+      "logging": {
+        "desc": "Logging output and verbosity.",
+        "label": "Logging"
+      },
+      "loglevel": {
+        "desc": "Controls plugin logging verbosity.",
+        "label": "Log level"
+      },
+      "playermessages": {
+        "desc": "Messages sent directly to players by this plugin.",
+        "label": "Player messages"
+      },
+      "reloadonchange": {
+        "desc": "If true, this plugin reloads settings when settings.properties changes.",
+        "label": "Reload on change"
+      },
+      "runtime": {
+        "desc": "Runtime reload and maintenance behavior.",
+        "label": "Runtime"
+      },
+      "eventlanguage": {
+        "label": "Event language",
+        "desc": "Language used for future event messages."
+      },
+      "retentiondays": {
+        "label": "Retention in days",
+        "desc": "Delete older events after this many days."
+      },
+      "chatlogging": {
+        "label": "Chat logging",
+        "desc": "Store local player chat in the event journal."
+      },
+      "discordchannelid": {
+        "label": "Discord event channel ID",
+        "desc": "A channel ID of 0 disables Discord forwarding."
+      },
+      "managerliveevents": {
+        "label": "Manager live events",
+        "desc": "Allow verified server administrators to view live events in Manager."
+      }
+    },
+    "template": {
+      "info": {
+        "panel": {
+          "info": "OZ Events",
+          "status": "Retention days: PH_WELCOME_MESSAGE"
+        }
+      }
+    }
+  },
+  "events": {
+    "title": "Events",
+    "description": "Administrative event history",
+    "legend": "Click an event to read the full text. Click a player, code, or channel to filter.",
+    "info": "Info / Status",
+    "empty": "No events found",
+    "reset": "Reset filters",
+    "filters": "Filters",
+    "system": "System",
+    "columns": "Player                    Event                                      Code                    Timestamp                  Channel",
+    "previous": "Previous",
+    "next": "Next",
+    "player": "Player",
+    "message": "Event",
+    "code": "Code",
+    "timestamp": "Timestamp (UTC)",
+    "channel": "Channel",
+    "adminData": "Event journal access is restricted to server administrators."
+  }
+}

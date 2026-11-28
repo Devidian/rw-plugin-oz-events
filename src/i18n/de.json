@@ -1,0 +1,109 @@
+{
+  "tc": {
+    "cmd": {
+      "help": "Hilfe:\nVerfügbare Chat-Kommandos:\n<color=red>/PH_PLUGIN_CMD status</color> zeigt plugin infos an\n<color=red>/PH_PLUGIN_CMD open</color> öffnet das Pluginmenü\n<color=red>/PH_PLUGIN_CMD help</color> zeigt diese Hilfe an\n\n<color=yellow>Tipp:</color> Binde den Befehl <color=red>/PH_PLUGIN_CMD open</color> an eine Taste der Maus oder Tastatur.",
+      "status": "🔎 Plugin Status\n➡️ Plugin version: PH_VERSION\n➡️ Installierte Sprachen: PH_LANG_AVAILABLE\n➡️ Deine Sprache: PH_LANGUAGE\n➡️ Verwendete Sprache: PH_USEDLANG"
+    },
+    "data": {
+      "desc": "Hier kannst du gespeicherte Spielerdaten für PH_PLUGIN_NAME ansehen.",
+      "empty": "Für dieses Plugin sind noch keine gespeicherten Spielerdaten verfügbar.",
+      "title": "Gespeicherte Daten für PH_PLUGIN_NAME"
+    },
+    "err": {
+      "cmd": {
+        "unknown": "Unbekanntes Kommando tippe <color=red>/PH_PLUGIN_CMD help</color> für Hilfe."
+      }
+    },
+    "msg": {
+      "plugin": {
+        "welcome": "ℹ️ <color=#F00000>PH_PLUGIN_NAME</color> | <color=#F0F000>vPH_PLUGIN_VERSION</color> | <color=#C0C0C0>/PH_PLUGIN_CMD</color> | geladen!"
+      }
+    },
+    "settings": {
+      "desc": "Hier kannst du spielerbezogene Einstellungen für PH_PLUGIN_NAME anpassen.",
+      "empty": "Für PH_PLUGIN_NAME sind noch keine Spieler-Einstellungen verfügbar.",
+      "title": "Plugin Einstellungen für PH_PLUGIN_NAME"
+    },
+    "setting": {
+      "enablewelcomemessage": {
+        "desc": "Wenn aktiv, sendet dieses Plugin eine Willkommensnachricht, wenn ein Spieler beitritt.",
+        "label": "Willkommensnachricht"
+      },
+      "examplesecret": {
+        "desc": "Template-Beispiel für einen sensiblen Wert. In echten Plugins ersetzen oder entfernen.",
+        "label": "Beispiel-Secret"
+      },
+      "examples": {
+        "desc": "Template-Beispiele ersetzen oder entfernen.",
+        "label": "Beispiele"
+      },
+      "logging": {
+        "desc": "Logging-Ausgabe und Detailgrad.",
+        "label": "Protokollierung"
+      },
+      "loglevel": {
+        "desc": "Steuert die Logging-Ausgabe des Plugins.",
+        "label": "Log-Level"
+      },
+      "playermessages": {
+        "desc": "Nachrichten, die dieses Plugin direkt an Spieler sendet.",
+        "label": "Spielernachrichten"
+      },
+      "reloadonchange": {
+        "desc": "Wenn aktiv, lädt dieses Plugin Einstellungen neu, wenn settings.properties geändert wird.",
+        "label": "Bei Änderung neu laden"
+      },
+      "runtime": {
+        "desc": "Reload- und Wartungsverhalten zur Laufzeit.",
+        "label": "Laufzeit"
+      },
+      "eventlanguage": {
+        "label": "Ereignissprache",
+        "desc": "Sprache für zukünftige Ereignistexte."
+      },
+      "retentiondays": {
+        "label": "Aufbewahrung in Tagen",
+        "desc": "Ältere Ereignisse nach dieser Anzahl von Tagen löschen."
+      },
+      "chatlogging": {
+        "label": "Chatprotokoll",
+        "desc": "Spielerchat lokal im Ereignisprotokoll speichern."
+      },
+      "discordchannelid": {
+        "label": "Discord-Ereigniskanal-ID",
+        "desc": "Kanal-ID 0 deaktiviert die Weiterleitung an Discord."
+      },
+      "managerliveevents": {
+        "label": "Manager-Live-Ereignisse",
+        "desc": "Live-Ereignisse für verifizierte Serveradministratoren im Manager anzeigen."
+      }
+    },
+    "template": {
+      "info": {
+        "panel": {
+          "info": "OZ Ereignisse",
+          "status": "Aufbewahrung in Tagen: PH_WELCOME_MESSAGE"
+        }
+      }
+    }
+  },
+  "events": {
+    "title": "Ereignisse",
+    "description": "Administratives Ereignisprotokoll",
+    "legend": "Ereignis anklicken für den vollständigen Text. Spieler, Code oder Kanal anklicken zum Filtern.",
+    "info": "Info / Status",
+    "empty": "Keine Ereignisse gefunden",
+    "reset": "Filter zurücksetzen",
+    "filters": "Filter",
+    "system": "System",
+    "columns": "Spieler                   Ereignis                                  Code                    Zeitpunkt                   Kanal",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "player": "Spieler",
+    "message": "Ereignis",
+    "code": "Code",
+    "timestamp": "Zeitpunkt (UTC)",
+    "channel": "Kanal",
+    "adminData": "Das Ereignisprotokoll ist nur für Serveradministratoren zugänglich."
+  }
+}

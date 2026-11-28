@@ -1,0 +1,7 @@
+{
+  "eventLanguage": "en",
+  "retentionDays": 14,
+  "chatLogging": false,
+  "discordChannelId": "0",
+  "managerLiveEvents": false
+}
