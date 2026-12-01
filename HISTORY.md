@@ -1,5 +1,9 @@
 # History
 
+## 0.1.1
+
+- Update the bundled Rising World PluginAPI and build configuration to 0.9.4.
+
 ## 0.1.0
 
 - Introduce the OZ Events local journal, administrator view, retention, optional chat logging and optional Discord and Manager forwarding.

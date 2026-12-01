@@ -1,6 +1,6 @@
 name: "OZ - Events"
 main: de.omegazirkel.risingworld.OZEvents
-version: 0.1.0
+version: 0.1.1
 author: "Maik 'Devidian' Laschober"
 team: "Omega Zirkel"
 description: "Administrative event journal"
