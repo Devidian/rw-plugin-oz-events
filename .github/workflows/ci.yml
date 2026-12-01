@@ -91,7 +91,14 @@ jobs:
 
       - name: Install OZ Tools locally
         working-directory: .ci/rw-plugin-oz-tools
-        run: mvn -B -DskipTests install
+        run: |
+          mvn -B install:install-file \
+            -Dfile=libs/PluginAPI.jar \
+            -DgroupId=net.risingworld \
+            -DartifactId=PluginAPI \
+            -Dversion=0.9.3.2 \
+            -Dpackaging=jar
+          mvn -B -DskipTests install
 
       - name: Check API helper
         run: ./scripts/verify-plugin-api.sh --summary
@@ -185,7 +192,14 @@ jobs:
 
       - name: Install OZ Tools locally
         working-directory: .ci/rw-plugin-oz-tools
-        run: mvn -B -DskipTests install
+        run: |
+          mvn -B install:install-file \
+            -Dfile=libs/PluginAPI.jar \
+            -DgroupId=net.risingworld \
+            -DartifactId=PluginAPI \
+            -Dversion=0.9.3.2 \
+            -Dpackaging=jar
+          mvn -B -DskipTests install
 
       - name: Verify tag, POM, and plugin.yml versions match
         if: startsWith(github.ref, 'refs/tags/')
