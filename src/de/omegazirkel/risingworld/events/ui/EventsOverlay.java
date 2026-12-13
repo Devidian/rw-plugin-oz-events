@@ -118,8 +118,9 @@ public final class EventsOverlay extends BasePluginOverlayWithPagedTabs {
             EventJournal.Entry entry = entries.get(i);
             int y = 18 + i * 8;
             cell(entry.playerName() == null ? text("system") : entry.playerName(), 0, y, 15, 7, TextAnchor.MiddleCenter, () -> { playerFilter = entry.playerId(); systemFilter = entry.playerId() == null; page = 0; load(); });
-            cell(entry.text().lines().findFirst().orElse(""), 15, y, 34, 7, TextAnchor.MiddleLeft,
-                    () -> uiPlayer.showInfoMessageBox(text("message"), entry.text().replace('<', '‹')));
+            String message = EventMessageText.format(entry.text());
+            cell(message.lines().findFirst().orElse(""), 15, y, 34, 7, TextAnchor.MiddleLeft,
+                    () -> uiPlayer.showInfoMessageBox(text("message"), message), true);
             cell(entry.code(), 49, y, 17, 7, TextAnchor.MiddleCenter, () -> { codeFilter = entry.code(); page = 0; load(); });
             cell(timestamp.format(entry.timestamp()), 66, y, 22, 7, TextAnchor.MiddleCenter, null);
             cell(entry.channel(), 88, y, 12, 7, TextAnchor.MiddleCenter, () -> { channelFilter = entry.channel(); page = 0; load(); });
@@ -129,6 +130,11 @@ public final class EventsOverlay extends BasePluginOverlayWithPagedTabs {
         button(text("next"), 75, 88, 25, 9, () -> { if (entries.size() > PAGE_SIZE) { page++; load(); } });
     }
     private void cell(String caption, int x, int y, int width, int height, TextAnchor align, Runnable action) {
+        cell(caption, x, y, width, height, align, action, false);
+    }
+
+    private void cell(String caption, int x, int y, int width, int height, TextAnchor align, Runnable action,
+            boolean richText) {
         OZUIElement cell = new OZUIElement();
         cell.setPivot(Pivot.UpperLeft);
         cell.setPosition(x, y, true);
@@ -147,7 +153,7 @@ public final class EventsOverlay extends BasePluginOverlayWithPagedTabs {
         label.setPivot(Pivot.UpperLeft);
         label.setPosition(2, 0, true);
         label.setSize(96, 100, true);
-        label.setRichTextEnabled(false);
+        label.setRichTextEnabled(richText);
         label.setTextWrap(false);
         label.setTextAlign(align);
         label.setPickable(false);

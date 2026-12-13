@@ -8,7 +8,7 @@
 
     <groupId>com.github.devidian</groupId>
     <artifactId>rw-plugin-oz-events</artifactId>
-    <version>0.1.1</version>
+    <version>0.2.0</version>
 
     <name>OZEvents</name>
     <description>Administrative event journal</description>
