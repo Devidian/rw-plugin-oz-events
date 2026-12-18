@@ -1,6 +1,8 @@
 # OZ Events
 
-OZ Events is an optional administrative event journal for Rising World. It requires OZ Tools 0.31.0 or newer with the event bridge. The provider is optional for producers and Discord Connect and Manager are optional consumers.
+Requires Rising World 0.9.4.5 and OZ Tools 0.37.0. You can enable the Events shortcut in player settings. It starts hidden and respects your existing permissions.
+
+OZ Events is an optional administrative event journal for Rising World. It requires OZ Tools 0.37.0 or newer with the event bridge. The provider is optional for producers and Discord Connect and Manager are optional consumers.
 
 Events are stored in a world-specific SQLite database in the plugin directory. Each event contains its originating plugin, code, channel, creation time, resolved text and, where applicable, the server-local player database ID and character name captured at creation. Event language defaults to English. Changing it affects newly ingested events. German is also available. No Steam ID, IP address or other external player identifier is collected by the journal.
 
@@ -10,4 +12,4 @@ Settings are world-specific and managed through the OZ Tools plugin settings int
 
 The shared erasure coordinator removes journal entries associated with the server-local player ID. Database backup retention and external destinations are governed by their own configuration. Chat content is user-authored and may mention other people.
 
-Build with Java 25 and Maven. Run `mvn test` and `mvn -DskipTests package`. Build against OZ Tools 0.31.0 or a compatible newer version.
+Build with Java 25 and Maven. Run `mvn test` and `mvn -DskipTests package`. Build against OZ Tools 0.37.0 or a compatible newer version.

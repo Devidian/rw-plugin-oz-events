@@ -8,7 +8,7 @@
 
     <groupId>com.github.devidian</groupId>
     <artifactId>rw-plugin-oz-events</artifactId>
-    <version>0.2.0</version>
+    <version>0.3.0</version>
 
     <name>OZEvents</name>
     <description>Administrative event journal</description>
@@ -40,14 +40,14 @@
         <dependency>
             <groupId>com.github.devidian</groupId>
             <artifactId>rw-plugin-oz-tools</artifactId>
-            <version>0.31.0</version>
+            <version>0.37.0</version>
         </dependency>
 
         <!-- Rising World PluginAPI -->
         <dependency>
             <groupId>net.risingworld</groupId>
             <artifactId>PluginAPI</artifactId>
-            <version>0.9.4</version>
+            <version>0.9.4.5</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
@@ -114,7 +114,7 @@
                             <file>${project.basedir}/libs/PluginAPI.jar</file>
                             <groupId>net.risingworld</groupId>
                             <artifactId>PluginAPI</artifactId>
-                            <version>0.9.4</version>
+                            <version>0.9.4.5</version>
                             <packaging>jar</packaging>
                         </configuration>
                     </execution>

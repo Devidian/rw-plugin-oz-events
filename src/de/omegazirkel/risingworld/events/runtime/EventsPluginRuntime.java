@@ -54,7 +54,7 @@ public final class EventsPluginRuntime {
         }
         uiRegistrations.add(PluginMenuManager.registerScopedPluginMenu(
                 new MenuItem(pluginName, "oz-events", "OZ Events", gui::openMainMenu)));
-        PluginShortcutVisibility.register(pluginName, player -> true);
+        PluginShortcutVisibility.register(pluginName, player -> EventsPlayerPluginSettings.shortcutVisible(pluginName, player));
         InventoryOverlayButtons.registerButton(pluginName, "Open", "oz-events",
                 event -> gui.openMainMenu(event.getPlayer()));
         SharedIndicators.registerProvider(pluginName, new SharedIndicatorProvider() {

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## [0.3.0] - 2026-12-18
+
+- You can enable the Events shortcut in player settings. It starts hidden and respects your existing permissions.
+- Requires Rising World 0.9.4.5 and OZ Tools 0.37.0.
+
 ## [0.2.0] - 2026-12-13
 
 - Display RichText colors and emphasis in the event table and full message dialog. Existing journal entries benefit immediately.
